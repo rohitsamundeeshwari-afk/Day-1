@@ -1,0 +1,149 @@
+//Artificial Intelligence (AI) is technology that enables computers to perform tasks that typically require human intelligence, such as:
+
+- Learning from data
+- Recognizing speech or images
+- Understanding language
+- Reasoning and problem-solving
+- Making decisions or predictions
+
+AI is a broad field; common approaches include machine learning and deep learning.
+
+An **AI agent** is an autonomous system that perceives information, reasons about it, makes decisions, and takes actions toward a goal.
+
+A typical agent includes:
+
+- **Perception:** Receives input from text, sensors, APIs, or databases
+- **Planning:** Determines how to achieve a goal
+- **Tools:** Performs actions such as searching, coding, or sending messages
+- **Memory:** Retains useful context or past results
+- **Execution:** Completes tasks and can adjust based on feedback
+
+For example, a coding agent can analyze a project, modify files, run tests, and fix errors without a person handling every step.
+
+Unlike a simple chatbot, an AI agent does not merely generate a response—it can also take actions and pursue objectives.
+
+| Chatbot | AI Agent |
+|---|---|
+| Primarily handles conversations | Acts toward a goal |
+| Usually responds to prompts | Plans and executes multiple steps |
+| Limited or no access to tools | Uses tools, APIs, files, or databases |
+| Memory is often limited to chat context | May retain memory and task state |
+| Mainly answers questions or gives suggestions | Can complete and verify tasks |
+
+**Example:** A chatbot can explain how to schedule a meeting. An AI agent can check your calendar, find a suitable time, invite participants, and send the confirmation.
+
+A chatbot can be one component of an AI agent, but the agent is distinguished by its ability to **plan, act, and adapt autonomously**.
+
+**Autonomous decision-making** means a system independently chooses actions to reach a goal, based on its inputs and operating rules.
+
+For example, an AI support agent may classify a request, search the knowledge base, and decide whether to answer or escalate it.
+
+Autonomy is usually limited by:
+
+- **Human-defined goals**
+- **Permissions and safety constraints**
+- **Available tools and information**
+- **Required approval for sensitive actions**
+
+It does not mean that the system is fully independent or error-free. Autonomy is better seen as operating without needing step-by-step human control.
+
+This describes a simple **AI student-support agent**:
+
+- **Goal:** Answer common college-related questions.
+- **Input:** A student enters a question.
+- **Brain / logic:** Analyzes the question and chooses or generates an appropriate response.
+- **Tools:** Python functions or services, such as checking deadlines, searching FAQs, or querying course details.
+- **Output:** A clear and helpful answer.
+
+**Example flow:**
+
+```text
+Student: “What are the library hours?”
+Input → Intent detection → Search schedule tool → Generate response
+Output: “The library is open from 8 AM to 10 PM on weekdays.”
+```
+
+The logic may use predefined rules, keywords, a database, or an AI model.
+
+Created 
+
+Created 
+
+Checked , no problems found
+
+Created:
+
+- Folder: `AgenticAI_PreAssessment`
+- File: `student_agent.py`
+- Included a basic interactive student-agent program
+
+The file has no detected errors. Run it with:
+
+```powershell
+python student_agent.py
+```
+
+Made changes.
+
+Please paste or attach the code you want added to `student_agent.py`, and I’ll insert it. The file is already created and saved.
+
+I’ll run the student agent from the terminal and verify its responses.
+
+Ran terminal command: cd "C:\Users\acer\OneDrive\Desktop\New folder\Agentic Ai\AgenticAI_PreAssessment"; python student_agent.py
+
+Sent `What are the library hours?` to terminal
+
+Checked terminal output
+
+`python student_agent.py` could not start because Python is not available or its installation is not configured in this environment.
+
+Try:
+
+```powershell
+py student_agent.py
+```
+
+If that also fails, install Python 3.11+ from python.org and enable **Add Python to PATH**. Then reopen VS Code and run:
+
+```powershell
+cd "C:\Users\acer\OneDrive\Desktop\New folder\Agentic Ai\AgenticAI_PreAssessment"
+python student_agent.py
+```
+
+Type `exit` to stop the program.
+
+Add at least TWO new capabilities, such as course recommendations, project ideas, interview preparation, or study timetable suggestions.
+Test each new capability with a suitable question.
+Be prepared to explain the changes you made.
+
+No. The current program is a small **rule-based conversational assistant**:
+
+- **Planning:** It cannot independently plan multiple actions. It selects a response from predefined keywords.
+- **External tools/APIs:** It only uses Python functions and does not call external APIs or services.
+- **Memory:** It does not remember earlier messages. It processes one question at a time; `memory` could require storing variables or a database.
+- **Autonomy:** It has limited autonomy, despite being called an agent.
+
+To make it more autonomous, add:
+
+- Goal and task decomposition
+- Tool calls, such as calendar, library, and student portal APIs
+- Persistent memory for preferences and previous interactions
+- Dynamic planning and reflection
+- A feedback mechanism and retry logic
+- Safety controls, permissions, and approval for sensitive actions
+- Logging and multi-step execution such as “find a course, create a plan, and add it to a calendar”No. The current program is a small **rule-based conversational assistant**:
+
+- **Planning:** It cannot independently plan multiple actions. It selects a response from predefined keywords.
+- **External tools/APIs:** It only uses Python functions and does not call external APIs or services.
+- **Memory:** It does not remember earlier messages. It processes one question at a time; `memory` could require storing variables or a database.
+- **Autonomy:** It has limited autonomy, despite being called an agent.
+
+To make it more autonomous, add:
+
+- Goal and task decomposition
+- Tool calls, such as calendar, library, and student portal APIs
+- Persistent memory for preferences and previous interactions
+- Dynamic planning and reflection
+- A feedback mechanism and retry logic
+- Safety controls, permissions, and approval for sensitive actions
+- Logging and multi-step execution such as “find a course, create a plan, and add it to a calendar” 
